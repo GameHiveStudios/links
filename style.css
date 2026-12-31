@@ -1,0 +1,33 @@
+:root{color-scheme:dark;--gold:#ffce32;--muted:#ababaf;--surface:#141416;--line:#27272c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#242014 0%,#0b0b0d 460px,#0b0b0d 100%);color:#f7f5f0;font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(100%,590px);margin:0 auto;padding:30px 20px 20px}
+header{text-align:center;margin-bottom:32px}
+.hero{width:100%;height:auto;max-height:215px;object-fit:cover;display:block;border:1px solid #3b3215;border-radius:20px;background:#050505;box-shadow:0 12px 45px #0006}
+h1{font-size:clamp(25px,6vw,33px);letter-spacing:-.7px;line-height:1.2;margin:24px 0 6px;font-weight:750}
+header p{margin:0;color:var(--muted);font-size:14px}
+section{margin:0 0 24px}
+h2{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;font-weight:750;color:#c6a952;margin:0 0 10px 3px}
+.link{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:13px 15px;min-height:75px;margin-bottom:8px;transition:border-color .15s,background .15s,transform .15s}
+.link:hover{background:#1b1913;border-color:#7c6624;transform:translateY(-1px)}
+.link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.symbol{width:40px;height:40px;flex:none;display:grid;place-items:center;border:1px solid #4d421f;border-radius:11px;background:#211d12;color:var(--gold);font-size:23px}
+.info{flex:1;min-width:0;display:block}
+strong,small{display:block}
+strong{font-size:15px;line-height:1.35;font-weight:650}
+small{font-size:12px;color:var(--muted);line-height:1.45;margin-top:3px;overflow-wrap:anywhere}
+.arrow{color:#837e70;font-size:19px}
+.featured{border-color:#ad8c25;background:linear-gradient(100deg,#2c2511,#16140d)}
+.featured strong,.featured .arrow{color:var(--gold)}
+footer{text-align:center;color:#8e8d90;font-size:12px;padding:5px 0 14px}
+@media(min-width:650px){main{padding-top:48px}}
+@media(prefers-reduced-motion:reduce){.link{transition:none}}
+
+.symbol.brand{background:#17171b;border-color:#39393e}
+.symbol.brand img{width:24px;height:24px;display:block;object-fit:contain}
+.brand-discord{background:#1b1b32!important;border-color:#3e4191!important}
+.brand-instagram{background:#291822!important;border-color:#673242!important}
+.brand-tiktok{background:#101015!important;border-color:#41414b!important}
+.brand-roblox{background:#232327!important;border-color:#3c3c42!important}
+.brand-steam{background:#172530!important;border-color:#2b455c!important}
+.brand-kofi{background:#2c1c17!important;border-color:#603626!important}
